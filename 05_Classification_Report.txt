@@ -1,0 +1,47 @@
+BREAST CANCER CLASSIFICATION USING ANN
+CONFUSION MATRIX AND CLASSIFICATION REPORT
+
+Original held-out test results (114 samples)
+
+CONFUSION MATRIX
+Confusion Matrix:
+[[41  1]
+ [ 5 67]]
+
+Rows: actual class (0 = Malignant, 1 = Benign)
+Columns: predicted class (0 = Malignant, 1 = Benign)
+
+                       Predicted
+Actual             Malignant   Benign
+Malignant              41         1
+Benign                  5        67
+
+Correct predictions: 108
+Incorrect predictions: 6
+One actual malignant sample was classified as benign.
+Five actual benign samples were classified as malignant.
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   Malignant       0.89      0.98      0.93        42
+      Benign       0.99      0.93      0.96        72
+
+    accuracy                           0.95       114
+   macro avg       0.94      0.95      0.94       114
+weighted avg       0.95      0.95      0.95       114
+
+PERFORMANCE METRICS
+Accuracy: 94.73684210526315 %
+Precision: 0.9852941176470589
+Recall: 0.9305555555555556
+F1-Score: 0.9571428571428572
+(Precision, recall and F1-score above use Benign as the positive class.)
+
+MALIGNANT-CLASS RECALL
+Malignant Class Recall: 0.9761904761904762
+Malignant Recall Percentage: 97.61904761904762 %
+
+The classification report uses rounded scores, whereas the separate metric
+outputs retain more decimal places. Both are consistent with the matrix.
+The project is educational; the model is not clinically validated.
